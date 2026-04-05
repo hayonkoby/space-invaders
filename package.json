@@ -1,0 +1,12 @@
+{
+  "name": "space-invaders-game",
+  "version": "1.0.0",
+  "description": "Space Invaders with online leaderboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
